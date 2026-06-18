@@ -1,4 +1,4 @@
-# Fiverr Sanitizer Version 3.2
+# Fiverr Sanitizer Version 3.6
 
 Fiverr Message Sanitizer is a modern React-based web application designed to help users write clear, professional, and error-free English messages. The app sanitizes raw text, highlights spelling mistakes, suggests grammar improvements, and provides instant translation to Bengali all in real time.
 
